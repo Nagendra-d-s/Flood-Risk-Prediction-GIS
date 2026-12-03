@@ -1,0 +1,26 @@
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# QGIS temporary files
+*.qgz~
+*.qgs~
+*.qgd
+
+# Temporary files
+*.tmp
+*.log
+
+# Environment variables
+.env
+
+# Large raw datasets - keep them outside Git
+data/raw/*
+!data/raw/**/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
